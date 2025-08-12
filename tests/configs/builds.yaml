@@ -1,0 +1,15 @@
+builds:
+  - name: make_tests
+    tasks:
+    - compile_exe
+    - pack_build
+  - name: simple_tests
+    tasks:
+      - setup_system
+  - name: bad_build
+    tasks:
+      - not_exist_task
+  - name: bad_build_second
+    tasks:
+      - cycle_task_first
+      - cycle_task_second

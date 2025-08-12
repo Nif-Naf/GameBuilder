@@ -1,0 +1,19 @@
+tasks:
+- name: compile_exe
+  dependencies:
+  - setup_system
+- name: pack_build
+  dependencies:
+    - create_dir
+- name: response_to_client
+  dependencies: []
+- name: setup_system
+  dependencies: []
+- name: create_dir
+  dependencies: []
+- name: cycle_task_first
+  dependencies:
+    - cycle_task_second
+- name: cycle_task_second
+  dependencies:
+    - cycle_task_first
